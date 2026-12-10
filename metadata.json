@@ -1,0 +1,8 @@
+{
+  "name": "ptnosenado-mp-pln-emenda",
+  "description": "Consulta de MPs e PLNs de crédito e de Emendas Parlamentares ao Orçamento.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "admin-danilo-pitarello-principal",
+    "email": "danilopitarello@gmail.com",
+    "nome": "Danilo Pitarello",
+    "senhaHash": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+    "nivelAcesso": "master",
+    "criadoEm": "2026-10-21T04:03:18.390Z",
+    "criadoPor": "sistema",
+    "status": "ativo",
+    "origem": "google"
+  },
+  {
+    "id": "admin-danilo-senado",
+    "email": "danilo.pitarello@senado.leg.br",
+    "nome": "Danilo Pitarello (Senado)",
+    "senhaHash": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+    "nivelAcesso": "master",
+    "criadoEm": "2026-10-21T04:03:18.390Z",
+    "criadoPor": "sistema",
+    "status": "ativo",
+    "origem": "cadastro"
+  }
+]

@@ -1,0 +1,65 @@
+Fase de Tramitação;Descrição Oficial (Sistema Legis / Senado & CN);Versão Curta;Código Oficial (idTipo / CodigoSituacao);Sigla Oficial;Vigência no Sistema
+Fase 1: Recebimento e Despacho Inicial;AGUARDANDO LEITURA;Aguardando Leitura;13;AGLEIT;Ativo
+Fase 1: Recebimento e Despacho Inicial;MATÉRIA LIDA EM PLENÁRIO.;Lida em Plenário;147;LEITURA;Ativo
+Fase 1: Recebimento e Despacho Inicial;AGUARDANDO DESPACHO;Aguardando Despacho;175;AGDESP;Ativo
+Fase 1: Recebimento e Despacho Inicial;MATÉRIA DESPACHADA;Matéria Despachada;177;MATDESP;Ativo
+Fase 1: Recebimento e Despacho Inicial;AUTUAÇÃO FINALIZADA;Autuada;115;AUTUAFIN;Ativo
+Fase 1: Recebimento e Despacho Inicial;MATÉRIA EM TRAMITAÇÃO;Em Tramitação;148;TRAMITA;Ativo
+Fase 1: Recebimento e Despacho Inicial;AGUARDANDO PUBLICAÇÃO;Aguardando Publicação;18;AGPUB;Extinto (1999)
+Fase 2: Instrução Técnica e Emendas (CMO);AGUARDANDO DESIGNAÇÃO DO RELATOR;Sem Relator;87;AGDREL;Ativo
+Fase 2: Instrução Técnica e Emendas (CMO);AGUARDANDO RECEBIMENTO DE EMENDAS;Prazo de Emendas;20;AGREMD;Ativo
+Fase 2: Instrução Técnica e Emendas (CMO);AGUARDANDO RECEBIMENTO DE EMENDAS PERANTE A MESA;Emendas na Mesa;88;AGREMESA;Ativo
+Fase 2: Instrução Técnica e Emendas (CMO);AGUARDANDO RECEBIMENTO DE EMENDAS AO RELATÓRIO PRELIMINAR;Emendas ao Rel. Preliminar;7366366;AGEMD_PRELIM;Ativo
+Fase 2: Instrução Técnica e Emendas (CMO);ENCERRADO O PRAZO PARA RECEBIMENTO DE EMENDAS;Fim do Prazo de Emendas;153;EPREM;Ativo
+Fase 2: Instrução Técnica e Emendas (CMO);ENCERRADO O PRAZO PARA RECEBIMENTO DE EMENDAS PERANTE A MESA;Fim Emendas na Mesa;7380792;EPREMESA;Ativo
+Fase 2: Instrução Técnica e Emendas (CMO);EM EXAME TÉCNICO PRELIMINAR;Em Exame Técnico;104;EXAME;Ativo
+Fase 2: Instrução Técnica e Emendas (CMO);AGUARDANDO ELABORAÇÃO DE NOTA TÉCNICA;Aguardando Nota Técnica;5;AGENT;Extinto (1999)
+Fase 2: Instrução Técnica e Emendas (CMO);MATÉRIA COM A RELATORIA;Com o Relator;91;RELATOR;Ativo
+Fase 2: Instrução Técnica e Emendas (CMO);AGUARDANDO PARECER (CN);Aguardando Parecer (CN);106;AGPAR;Ativo
+Fase 2: Instrução Técnica e Emendas (CMO);AGUARDANDO LEITURA PARECER (ES);Aguardando Leitura Parecer;14;AGLPAR;Ativo
+Fase 2: Instrução Técnica e Emendas (CMO);AGUARDANDO AUDIÊNCIA PÚBLICA;Aguardando Audiência;7352323;AGAUDPUB;Ativo
+Fase 2: Instrução Técnica e Emendas (CMO);AUDIÊNCIA PÚBLICA REALIZADA;Audiência Realizada;7352321;AUDPUBREALIZ;Ativo
+Fase 2: Instrução Técnica e Emendas (CMO);AGUARDANDO INFORMAÇÕES;Aguardando Informações;11;AGINF;Ativo
+Fase 2: Instrução Técnica e Emendas (CMO);AGUARDANDO INFORMAÇÕES COMPLEMENTARES;Aguardando Info. Compl.;100;AGINFCOMP;Ativo
+Fase 2: Instrução Técnica e Emendas (CMO);INFORMAÇÕES RECEBIDAS;Informações Recebidas;79;INFREC;Ativo
+Fase 2: Instrução Técnica e Emendas (CMO);AGUARDANDO DOCUMENTAÇÃO COMPLEMENTAR SOLICITADA;Aguardando Documentação;82;AGDOC;Ativo
+Fase 2: Instrução Técnica e Emendas (CMO);FIXAÇÃO DE CALENDÁRIO;Calendário Fixado;151;FIXA;Ativo
+Fase 2: Instrução Técnica e Emendas (CMO);PRAZO FINAL PRORROGADO;Prazo Prorrogado;152;PRFP;Ativo
+Fase 3: Deliberação na Comissão (CMO);PRONTA PARA A PAUTA NA COMISSÃO;Pronta para Pauta (CMO);42;PRONTPAUT;Ativo
+Fase 3: Deliberação na Comissão (CMO);INCLUÍDA NA PAUTA DA REUNIÃO;Pautada na Reunião;138;INPAUTA;Ativo
+Fase 3: Deliberação na Comissão (CMO);PEDIDO DE VISTA CONCEDIDO;Pedido de Vista;90;PEDVISTA;Ativo
+Fase 3: Deliberação na Comissão (CMO);APROVADO PARECER PRELIMINAR NA COMISSÃO;Parecer Preliminar Aprovado;182;APPARPREL;Ativo
+Fase 3: Deliberação na Comissão (CMO);APROVADO PARECER DE COMITÊ;Parecer de Comitê Aprovado;7352396;APRVPARCOMITE;Ativo
+Fase 3: Deliberação na Comissão (CMO);APROVADO PARECER NA COMISSÃO;Parecer Aprovado na CMO;89;APRVPAR;Ativo
+Fase 4: Deliberação no Plenário do Congresso Nacional;PRONTO PARA DELIBERAÇÃO DO PLENÁRIO;Pronta para Plenário;8;PRONDEPLEN;Ativo
+Fase 4: Deliberação no Plenário do Congresso Nacional;AGENDADA PARA ORDEM DO DIA;Agendada Ordem do Dia;86;AGDDO;Ativo
+Fase 4: Deliberação no Plenário do Congresso Nacional;INCLUÍDA EM ORDEM DO DIA;Em Ordem do Dia;78;INCLOD;Ativo
+Fase 4: Deliberação no Plenário do Congresso Nacional;INCLUÍDO PARECER EM ORDEM DO DIA;Parecer em Ordem do Dia;127;INCLOD(PAR;Ativo
+Fase 4: Deliberação no Plenário do Congresso Nacional;SOBRESTADA;Sobrestada;62;SBRTA;Ativo
+Fase 4: Deliberação no Plenário do Congresso Nacional;SOBRESTANDO A PAUTA DO CONGRESSO NACIONAL;Sobrestamento Pauta CN;172;SOBPAUTCN;Ativo
+Fase 4: Deliberação no Plenário do Congresso Nacional;APROVADA;Aprovada;25;APRVD;Ativo
+Fase 4: Deliberação no Plenário do Congresso Nacional;APROVADO O SUBSTITUTIVO;Substitutivo Aprovado;113;APRVSUB;Ativo
+Fase 4: Deliberação no Plenário do Congresso Nacional;AGUARDANDO ELABORAÇÃO REDAÇÃO FINAL;Em Redação Final;6;AGERF;Extinto (1999)
+Fase 5: Sanção, Veto e Promulgação;REMETIDA À SANÇÃO;Remetida à Sanção;57;RMSAN;Ativo
+Fase 5: Sanção, Veto e Promulgação;REMETIDA AO GABINETE CIVIL;Remetida ao Gabinete Civil;54;RMGC;Ativo
+Fase 5: Sanção, Veto e Promulgação;RECEBIDOS AUTÓGRAFOS DA PRESIDÊNCIA DA REPÚBLICA;Autógrafos Recebidos;4;RECAUT;Extinto (1999)
+Fase 5: Sanção, Veto e Promulgação;VETADA;Vetada;77;VTDA;Ativo
+Fase 5: Sanção, Veto e Promulgação;VETO DELIBERADO PELO PLENÁRIO;Veto Deliberado;184;VETDELIB;Ativo
+Fase 5: Sanção, Veto e Promulgação;VETO MANTIDO;Veto Mantido;102;VETOMANT;Extinto (2019)
+Fase 5: Sanção, Veto e Promulgação;VETO DERRUBADO;Veto Derrubado;103;VETODERR;Extinto (2019)
+Fase 5: Sanção, Veto e Promulgação;REMETIDA À PROMULGAÇÃO;Remetida à Promulgação;55;RMPRO;Ativo
+Fase 5: Sanção, Veto e Promulgação;REMETIDA À PROMULGAÇÃO COM DISPOSITIVOS PENDENTES DE DELIBERAÇÃO;Remetida à Promulgação (Pend.);7369335;RMPROPENDENTE;Ativo
+Fase 6: Encerramento e Desfechos;TRANSFORMADA EM NORMA JURÍDICA;Virou Lei;64;TNJR;Ativo
+Fase 6: Encerramento e Desfechos;TRANSFORMADA EM NORMA JURÍDICA COM VETO PARCIAL;Virou Lei (c/ Veto Parcial);92;TNJRVETO;Ativo
+Fase 6: Encerramento e Desfechos;TRAMITAÇÃO ENCERRADA;Tramitação Encerrada;183;TRMENC;Ativo
+Fase 6: Encerramento e Desfechos;PREJUDICADA;Prejudicada;43;PRJDA;Ativo
+Fase 6: Encerramento e Desfechos;PREJUDICADA AO FINAL DA LEGISLATURA;Prejudicada (Fim Legislatura);144;PREJFINLEG;Ativo
+Fase 6: Encerramento e Desfechos;RETIRADA PELO AUTOR;Retirada pelo Autor;60;RTPA;Ativo
+Fase 6: Encerramento e Desfechos;DESISTÊNCIA DE APRESENTAÇÃO;Desistência;7351483;DESIST_APRES;Ativo
+Fase 6: Encerramento e Desfechos;REJEITADA;Rejeitada;49;RJTDA;Ativo
+Fase 6: Encerramento e Desfechos;DEVOLVIDA;Devolvida;39;DEVOLV;Extinto (1999)
+Fase 6: Encerramento e Desfechos;DEVOLVIDO EM ATENDIMENTO A DECISAO JUDICIAL;Devolvida (Decisão Judicial);179;DEVOLVDJ;Ativo
+Fase 6: Encerramento e Desfechos;ARQUIVADA;Arquivada;137;ARQV;Ativo
+Fase 6: Encerramento e Desfechos;ARQUIVADA AO FINAL DA LEGISLATURA;Arquivada (Fim Legislatura);28;ARQVD;Ativo
+Fase 6: Encerramento e Desfechos;SEM EFICÁCIA;Sem Eficácia;63;SEFICA;Ativo
+Fase 6: Encerramento e Desfechos;REVOGADA;Revogada;48;RVGA;Ativo

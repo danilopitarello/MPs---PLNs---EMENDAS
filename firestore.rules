@@ -1,0 +1,145 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Default-deny global safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() > 0 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isRootAdmin() {
+      return isSignedIn() && (
+        request.auth.token.email.lower() == 'danilopitarello@gmail.com' ||
+        request.auth.token.email.lower() == 'danilo.pitarello@senado.leg.br'
+      );
+    }
+
+    function isAdmin() {
+      return isRootAdmin() || (
+        isSignedIn() && exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    function isValidUser(data) {
+      return data.keys().hasAll(['uid', 'email', 'role']) &&
+             data.uid is string && data.uid.size() > 0 && data.uid.size() <= 128 &&
+             data.email is string && data.email.size() > 0 && data.email.size() <= 128 &&
+             data.role in ['master', 'administrador', 'usuario'];
+    }
+
+    function isValidCarga(data) {
+      return data.keys().hasAll(['modulo', 'dataCarga', 'usuarioResponsavel']) &&
+             data.modulo in ['MPS', 'EMENDAS'] &&
+             data.dataCarga is string && data.dataCarga.size() <= 64 &&
+             data.usuarioResponsavel is string && data.usuarioResponsavel.size() <= 128;
+    }
+
+    // Regras para perfis de Usuários
+    match /users/{userId} {
+      allow get: if isSignedIn() && (request.auth.uid == userId || isAdmin());
+      allow list: if isAdmin();
+      allow create: if isSignedIn() && isValidId(userId) && isValidUser(request.resource.data) && (
+        isRootAdmin() ||
+        (isAdmin() && request.resource.data.role == 'usuario') ||
+        (request.auth.uid == userId && request.resource.data.role == 'usuario')
+      );
+      allow update: if isSignedIn() && isValidId(userId) && isValidUser(request.resource.data) && (
+        isRootAdmin() ||
+        (isAdmin() && resource.data.role == 'usuario' && request.resource.data.role == 'usuario') ||
+        (request.auth.uid == userId && request.resource.data.role == resource.data.role)
+      );
+      allow delete: if isRootAdmin() || (isAdmin() && resource.data.role == 'usuario');
+    }
+
+    // Regras para concessão de Administradores (exclusivo para o Administrador Master)
+    match /admins/{adminUid} {
+      allow get, list: if isSignedIn();
+      allow create, update, delete: if isRootAdmin() && isValidId(adminUid);
+    }
+
+    // Regras para Auditoria de Cargas de Dados
+    match /cargas/{cargaId} {
+      allow get, list: if true;
+      allow create, update: if isValidId(cargaId);
+      allow delete: if isRootAdmin() && isValidId(cargaId);
+    }
+
+    // Regras para Relatos de Falhas e Erros Reportados
+    match /relatos_erros/{relatoId} {
+      allow get, list: if isSignedIn();
+      allow create: if true; // Permite reporte tanto por usuários autenticados quanto convidados
+      allow update: if isAdmin();
+      allow delete: if isRootAdmin();
+    }
+
+    // Regras para Status Central e Timestamps das Bases no Provedor
+    match /status_bases/{docId} {
+      allow get, list: if true;
+      allow create, update: if isValidId(docId);
+      allow delete: if isRootAdmin() && isValidId(docId);
+    }
+
+    // Regras para Persistência e Sincronização das Bases Consolidadas (incluindo chunks)
+    match /bases_consolidadas/{modulo} {
+      allow get, list: if true;
+      allow create, update: if isValidId(modulo);
+      allow delete: if true;
+    }
+
+    // Regras para Agendamentos de Relatórios por E-mail
+    match /agendamentos_relatorios_email/{agendamentoId} {
+      allow get, list: if true;
+      allow create, update, delete: if true;
+    }
+
+    // Regras para Projetos de Lei do Congresso Nacional (PLNs)
+    match /plns/{plnId} {
+      allow get, list: if true;
+      allow create, update, delete: if true;
+      
+      match /allocations/{allocationId} {
+        allow get, list: if true;
+        allow create, update, delete: if true;
+      }
+    }
+
+    // Regras para Controle de Concorrência e Sincronização de PLNs
+    match /pln_sync_jobs/{ano} {
+      allow get, list: if true;
+      allow create, update, delete: if true;
+    }
+
+    // Regras para Telefones e Contatos de WhatsApp
+    match /contatos_whatsapp/{contatoId} {
+      allow get, list: if true;
+      allow create, update, delete: if true;
+    }
+
+    // Regras para Persistência de Usuários Cadastrados e Administradores entre Republicações
+    match /usuarios_sistema/{usuarioId} {
+      allow get, list: if true;
+      allow create, update, delete: if true;
+    }
+
+    // Regras para Configurações Globais do Sistema (SMTP, Parâmetros Iniciais, Tabela de Status)
+    match /configuracoes_sistema/{configId} {
+      allow get, list: if true;
+      allow create, update, delete: if true;
+    }
+
+    // Regras para Preferências Individuais dos Usuários
+    match /preferencias_usuarios/{prefId} {
+      allow get, list: if true;
+      allow create, update, delete: if true;
+    }
+  }
+}
+

@@ -1,0 +1,123 @@
+@import "tailwindcss";
+
+@layer utilities {
+  /* Sombra suave e equilibrada, reduzindo a intensidade escura da tela */
+  .shadow-omni {
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04), 0 0 2px rgba(0, 0, 0, 0.02);
+  }
+  .shadow-omni-md {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05), 0 0 3px rgba(0, 0, 0, 0.02);
+  }
+  .shadow-omni-lg {
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06), 0 0 4px rgba(0, 0, 0, 0.03);
+  }
+  .shadow-omni-btn {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08), 0 0 2px rgba(0, 0, 0, 0.04);
+  }
+  .shadow-omni-btn:hover {
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12), 0 0 3px rgba(0, 0, 0, 0.06);
+  }
+  .shadow-omni-btn-blue {
+    box-shadow: 0 0 10px rgba(0, 51, 102, 0.25), 0 0 3px rgba(0, 51, 102, 0.15);
+  }
+  .shadow-omni-btn-blue:hover {
+    box-shadow: 0 0 16px rgba(0, 51, 102, 0.38), 0 0 5px rgba(0, 51, 102, 0.22);
+  }
+
+  /* Ocultar barra de rolagem mantendo funcionalidade de rolagem (cross-browser) */
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Animações da Estrela na Janela Unificada de Consulta */
+  @keyframes spin-continuous {
+    from {
+      transform: rotate(0deg);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  @keyframes spin-decelerate {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(1080deg);
+    }
+  }
+
+  .animate-spin-continuous {
+    animation: spin-continuous 2.6s linear infinite;
+    will-change: transform;
+  }
+
+  .animate-spin-decelerate {
+    animation: spin-decelerate 1.2s cubic-bezier(0.1, 0.7, 0.1, 1) forwards;
+  }
+
+  .animate-spin-stopped {
+    transform: rotate(0deg);
+  }
+
+  /* Piscar suave em vermelho para indicação de filtros ativos */
+  @keyframes pulse-red-soft {
+    0%, 100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+    50% {
+      opacity: 0.3;
+      transform: scale(0.92);
+    }
+  }
+
+  .animate-pulse-red-soft {
+    animation: pulse-red-soft 1.6s ease-in-out infinite;
+  }
+
+  /* Animação de persiana rolando para baixo (e reversa para cima se perto da borda inferior) */
+  @keyframes tooltip-blind-down {
+    0% {
+      opacity: 0.2;
+      clip-path: inset(0 0 100% 0);
+      transform: translateY(-4px) scaleY(0.92);
+    }
+    100% {
+      opacity: 1;
+      clip-path: inset(0 0 0% 0);
+      transform: translateY(0) scaleY(1);
+    }
+  }
+
+  @keyframes tooltip-blind-up {
+    0% {
+      opacity: 0.2;
+      clip-path: inset(100% 0 0 0);
+      transform: translateY(4px) scaleY(0.92);
+    }
+    100% {
+      opacity: 1;
+      clip-path: inset(0% 0 0 0);
+      transform: translateY(0) scaleY(1);
+    }
+  }
+
+  .animate-tooltip-blind-down {
+    transform-origin: top center;
+    animation: tooltip-blind-down 240ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    will-change: clip-path, transform, opacity;
+  }
+
+  .animate-tooltip-blind-up {
+    transform-origin: bottom center;
+    animation: tooltip-blind-up 240ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    will-change: clip-path, transform, opacity;
+  }
+}
+

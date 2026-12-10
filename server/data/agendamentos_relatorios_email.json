@@ -1,0 +1,79 @@
+[
+  {
+    "titulo": "MPs",
+    "destinatarios": [
+      "yanaj@senado.leg.br"
+    ],
+    "id": "agendamento_mps_1794040142279",
+    "horario": "08:00",
+    "atualizadoEm": "2026-11-09T11:01:35.401Z",
+    "ultimoErro": "",
+    "ativo": true,
+    "mensagemTexto": "Boom dia! \nSegue em anexo o relatório de MPs.",
+    "criadoPor": "danilopitarello@gmail.com",
+    "telefones": [],
+    "ultimoStatus": "sucesso",
+    "filtros": {
+      "numero": "TODOS",
+      "incluirReabertas": true,
+      "tipoCredito": "TODOS",
+      "orgao": "TODOS",
+      "relator": "TODOS",
+      "status": "TODOS",
+      "busca": "",
+      "ano": "2026"
+    },
+    "diasSemana": [
+      1
+    ],
+    "formatosAnexo": [
+      "HTML",
+      "EXCEL"
+    ],
+    "criadoEm": "2026-11-07T09:45:20.744Z",
+    "canais": [
+      "EMAIL"
+    ],
+    "modulo": "mps"
+  },
+  {
+    "titulo": "Relatório Diário de MPs 2",
+    "formatosAnexo": [
+      "HTML",
+      "EXCEL"
+    ],
+    "criadoEm": "2026-11-07T08:31:55.008Z",
+    "horario": "05:55",
+    "mensagemTexto": "Prezado(a),\n\nSegue em anexo o relatório analítico institucional gerado automaticamente pelo sistema de Acompanhamento Orçamentário (PT no Senado Federal), de acordo com os filtros previamente configurados.\n\nPara visualizar o relatório com gráficos, indicadores e tabelas interativas completas, baixe o arquivo HTML anexo e abra-o em qualquer navegador de internet.\n\nAtenciosamente,\nLiderança do PT no Senado Federal",
+    "ativo": true,
+    "ultimoStatus": "sucesso",
+    "diasSemana": [
+      6
+    ],
+    "id": "agendamento_mps_1794040315008",
+    "filtros": {
+      "numero": "TODOS",
+      "tipoCredito": "TODOS",
+      "orgao": "TODOS",
+      "ano": "2026",
+      "relator": "TODOS",
+      "busca": "",
+      "status": "TODOS",
+      "incluirReabertas": true
+    },
+    "destinatarios": [
+      "danilo.rodrigues@senado.leg.br"
+    ],
+    "ultimoErro": "",
+    "atualizadoEm": "2026-11-07T08:51:06.022Z",
+    "modulo": "mps",
+    "criadoPor": "danilopitarello@gmail.com",
+    "telefones": [
+      "6181049257"
+    ],
+    "canais": [
+      "EMAIL",
+      "WHATSAPP"
+    ]
+  }
+]

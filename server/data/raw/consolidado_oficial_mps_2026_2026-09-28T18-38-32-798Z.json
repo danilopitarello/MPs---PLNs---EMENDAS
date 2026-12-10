@@ -1,0 +1,14 @@
+{
+  "anoExercicio": 2026,
+  "dataHoraAtualizacao": "2026-09-28T18:38:32.798Z",
+  "totalDotacao": 0,
+  "totalEmpenhado": 0,
+  "totalPago": 0,
+  "percentualEmpenhado": 0,
+  "totalLinhas": 0,
+  "statusOrigem": {
+    "siop": "FALLBACK_BASE_OFICIAL",
+    "portalTransparencia": "ONLINE",
+    "senado": "ONLINE"
+  }
+}

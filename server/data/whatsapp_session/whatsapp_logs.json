@@ -1,0 +1,17 @@
+[
+  {
+    "id": "wa_log_1793932744691",
+    "timestamp": "2026-11-06T02:39:04.691Z",
+    "titulo": "Disparo de Teste Manual WhatsApp",
+    "modulo": "teste",
+    "telefones": [
+      "5561988887777"
+    ],
+    "anexos": [
+      "Relatorio_Teste_PT_Senado.html"
+    ],
+    "status": "sucesso",
+    "mensagem": "Enviado com sucesso para 1 de 1 contato(s) com 1 anexo(s).",
+    "duracaoMs": 0
+  }
+]

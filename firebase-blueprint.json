@@ -1,0 +1,552 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "Dados cadastrais dos usuários do sistema ptsenado",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Identificador único do usuário no Firebase Auth"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Endereço de email do usuário"
+        },
+        "nome": {
+          "type": "string",
+          "description": "Nome completo ou de exibição do usuário",
+          "maxLength": 100
+        },
+        "celular": {
+          "type": "string",
+          "description": "Número de telefone celular do usuário",
+          "maxLength": 30
+        },
+        "senha": {
+          "type": "string",
+          "description": "Senha de 4 dígitos numéricos",
+          "maxLength": 4
+        },
+        "role": {
+          "type": "string",
+          "enum": ["master", "administrador", "usuario"],
+          "description": "Nível de acesso no sistema"
+        },
+        "criadoPor": {
+          "type": "string",
+          "description": "Email do administrador que cadastrou o usuário"
+        },
+        "criadoEm": {
+          "type": "string",
+          "description": "Data ISO de criação do registro"
+        },
+        "ativo": {
+          "type": "boolean",
+          "description": "Indica se o acesso está ativo"
+        }
+      },
+      "required": ["uid", "email", "role"]
+    },
+    "AdminRole": {
+      "title": "AdminRole",
+      "description": "Registro de permissão de administrador no Firestore",
+      "type": "object",
+      "properties": {
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Email do administrador"
+        },
+        "atribuidoEm": {
+          "type": "string",
+          "description": "Data de concessão do privilégio"
+        }
+      },
+      "required": ["email"]
+    },
+    "CargaRegistro": {
+      "title": "CargaRegistro",
+      "description": "Registro de histórico de cargas de dados do SIOP no provedor",
+      "type": "object",
+      "properties": {
+        "modulo": {
+          "type": "string",
+          "enum": ["MPS", "EMENDAS"],
+          "description": "Módulo correspondente da carga"
+        },
+        "nomeArquivo": {
+          "type": "string",
+          "maxLength": 255,
+          "description": "Nome do arquivo original ingerido"
+        },
+        "hashArquivo": {
+          "type": "string",
+          "description": "Hash SHA-256 do arquivo bruto"
+        },
+        "totalRegistros": {
+          "type": "number",
+          "description": "Quantidade de registros processados"
+        },
+        "dataCarga": {
+          "type": "string",
+          "description": "Data e hora ISO da carga"
+        },
+        "usuarioResponsavel": {
+          "type": "string",
+          "description": "Email do administrador que realizou a carga"
+        }
+      },
+      "required": ["modulo", "dataCarga", "usuarioResponsavel"]
+    },
+    "RelatoErro": {
+      "title": "RelatoErro",
+      "description": "Relato de falhas ou erros reportados por usuários e administradores",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Identificador único do relato"
+        },
+        "titulo": {
+          "type": "string",
+          "description": "Título do erro reportado"
+        },
+        "descricao": {
+          "type": "string",
+          "description": "Descrição detalhada do problema"
+        },
+        "modulo": {
+          "type": "string",
+          "enum": ["MPS", "EMENDAS", "GERAL"],
+          "description": "Módulo onde ocorreu o erro"
+        },
+        "prioridade": {
+          "type": "string",
+          "enum": ["Baixa", "Média", "Alta", "Crítica"],
+          "description": "Nível de prioridade ou gravidade da ocorrência"
+        },
+        "categoria": {
+          "type": "string",
+          "enum": ["Erro de dado", "Erro de interface", "Erro de sistema", "Erro de cálculo orçamentário", "Outro"],
+          "description": "Classificação da categoria de erro"
+        },
+        "autorNome": {
+          "type": "string",
+          "description": "Nome do usuário que reportou"
+        },
+        "autorEmail": {
+          "type": "string",
+          "description": "Email do usuário que reportou"
+        },
+        "usuarioTipo": {
+          "type": "string",
+          "description": "Perfil do usuário (administrador, usuario, visitante)"
+        },
+        "status": {
+          "type": "string",
+          "enum": ["Pendente", "Resolvido"],
+          "description": "Status de resolução do problema"
+        },
+        "timestamp": {
+          "type": "number",
+          "description": "Timestamp numérico do registro"
+        },
+        "dataHora": {
+          "type": "string",
+          "description": "Data e hora formatada"
+        },
+        "totalAnexos": {
+          "type": "number",
+          "description": "Quantidade de anexos incluídos"
+        },
+        "nomesAnexos": {
+          "type": "array",
+          "description": "Lista com nomes dos arquivos anexados"
+        }
+      },
+      "required": ["id", "titulo", "descricao", "status"]
+    },
+    "StatusBases": {
+      "title": "StatusBases",
+      "description": "Metadados globais e timestamps de sincronização das bases de dados no provedor",
+      "type": "object",
+      "properties": {
+        "timestampCargaMps": {
+          "type": "number",
+          "description": "Timestamp numérico da última carga do arquivo de MPs"
+        },
+        "timestampCargaEmendas": {
+          "type": "number",
+          "description": "Timestamp numérico da última carga do arquivo de Emendas"
+        },
+        "dataUltimaAlteracao": {
+          "type": "string",
+          "description": "Data e hora ISO da alteração"
+        },
+        "nomeArquivoMps": {
+          "type": "string",
+          "description": "Nome do último arquivo de MPs ingerido"
+        },
+        "nomeArquivoEmendas": {
+          "type": "string",
+          "description": "Nome do último arquivo de Emendas ingerido"
+        },
+        "usuarioResponsavel": {
+          "type": "string",
+          "description": "Email do administrador responsável pela carga"
+        },
+        "totalMedidasMps": {
+          "type": "number",
+          "description": "Total de MPs consolidadas na base"
+        },
+        "totalRegistrosEmendas": {
+          "type": "number",
+          "description": "Total de registros de emendas na base"
+        }
+      }
+    },
+    "BaseConsolidada": {
+      "title": "BaseConsolidada",
+      "description": "Armazenamento em nuvem da base consolidada ativa para sincronização entre dispositivos",
+      "type": "object",
+      "properties": {
+        "modulo": {
+          "type": "string",
+          "enum": ["MPS", "EMENDAS"],
+          "description": "Módulo correspondente"
+        },
+        "timestampCarga": {
+          "type": "number",
+          "description": "Timestamp de quando a base foi gerada no provedor"
+        },
+        "dataHoraConsulta": {
+          "type": "string",
+          "description": "Data e hora formatada da consulta"
+        },
+        "nomeArquivoOriginal": {
+          "type": "string",
+          "description": "Nome do arquivo original utilizado na consolidação"
+        },
+        "usuarioUpload": {
+          "type": "string",
+          "description": "Email do administrador que realizou o upload"
+        },
+        "totalRegistros": {
+          "type": "number",
+          "description": "Quantidade de registros ou medidas"
+        },
+        "dadosJson": {
+          "type": "string",
+          "description": "Payload serializado JSON da base de dados ativa para replicação imediata"
+        }
+      },
+      "required": ["modulo", "timestampCarga"]
+    },
+    "AgendamentoRelatorioEmail": {
+      "title": "AgendamentoRelatorioEmail",
+      "description": "Configuração de envio periódico automatizado de relatórios HTML por e-mail",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Identificador único do agendamento"
+        },
+        "titulo": {
+          "type": "string",
+          "description": "Nome ou rótulo de identificação do agendamento",
+          "maxLength": 150
+        },
+        "modulo": {
+          "type": "string",
+          "enum": ["mps", "emendas"],
+          "description": "Módulo correspondente da consulta"
+        },
+        "destinatarios": {
+          "type": "array",
+          "description": "Lista de e-mails para recebimento do relatório"
+        },
+        "diasSemana": {
+          "type": "array",
+          "description": "Dias da semana para disparo (0=Dom, 1=Seg, ..., 6=Sáb)"
+        },
+        "horario": {
+          "type": "string",
+          "description": "Horário de Brasília no formato HH:mm",
+          "maxLength": 5
+        },
+        "filtros": {
+          "type": "string",
+          "description": "Filtros serializados em JSON da consulta de MPs ou Emendas"
+        },
+        "ativo": {
+          "type": "boolean",
+          "description": "Indica se o agendamento está ativo"
+        },
+        "criadoPor": {
+          "type": "string",
+          "description": "E-mail do administrador que criou o agendamento"
+        },
+        "criadoEm": {
+          "type": "string",
+          "description": "Data ISO de criação"
+        },
+        "atualizadoEm": {
+          "type": "string",
+          "description": "Data ISO da última alteração"
+        },
+        "ultimoEnvioEm": {
+          "type": "string",
+          "description": "Data ISO do último envio bem sucedido"
+        },
+        "ultimoStatus": {
+          "type": "string",
+          "enum": ["sucesso", "erro", "pendente"],
+          "description": "Status do último disparo realizado"
+        },
+        "ultimoErro": {
+          "type": "string",
+          "description": "Mensagem descritiva caso o último disparo tenha falhado"
+        }
+      },
+      "required": ["id", "titulo", "modulo", "destinatarios", "diasSemana", "horario", "ativo"]
+    },
+    "PLN": {
+      "title": "PLN",
+      "description": "Registro consolidado de Projeto de Lei do Congresso Nacional (PLN)",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Identificador único de negócio, ex: PLN-2026-0027"
+        },
+        "codigoMateria": {
+          "type": "string",
+          "description": "Código interno da matéria no Senado"
+        },
+        "numero": {
+          "type": "number",
+          "description": "Número do PLN"
+        },
+        "anoApresentacao": {
+          "type": "number",
+          "description": "Ano de apresentação da proposição"
+        },
+        "exercicioOrcamentario": {
+          "type": "number",
+          "description": "Exercício orçamentário beneficiado"
+        },
+        "autor": {
+          "type": "string",
+          "description": "Autor da matéria (Poder Executivo)"
+        },
+        "dataApresentacao": {
+          "type": "string",
+          "description": "Data de apresentação oficial"
+        },
+        "ementa": {
+          "type": "string",
+          "description": "Ementa oficial completa do PLN"
+        },
+        "resumoCurto": {
+          "type": "string",
+          "description": "Resumo determinístico ou oficial publicado"
+        },
+        "tipoProposicao": {
+          "type": "string",
+          "description": "Natureza da proposição (Crédito Adicional, LDO, LOA, etc.)"
+        },
+        "tipoCredito": {
+          "type": "string",
+          "description": "Subtipo de crédito (Suplementar, Especial, Extraordinário, etc.)"
+        },
+        "valorOriginalCentavos": {
+          "type": "string",
+          "description": "Valor total proposto expresso em centavos inteiros"
+        },
+        "valorVigenteCentavos": {
+          "type": "string",
+          "description": "Valor total vigente ou aprovado em centavos"
+        },
+        "statusOficial": {
+          "type": "string",
+          "description": "Status bruto reportado pelo Senado"
+        },
+        "statusNormalizado": {
+          "type": "string",
+          "description": "Situação normalizada derivada"
+        },
+        "aprovadoCMO": {
+          "type": "boolean",
+          "description": "Indica se houve aprovação formal na CMO"
+        },
+        "aprovadoCongresso": {
+          "type": "boolean",
+          "description": "Indica se foi aprovado em Plenário do Congresso Nacional"
+        },
+        "convertidoLei": {
+          "type": "boolean",
+          "description": "Indica se foi promulgado/sancionado em Lei"
+        },
+        "normaResultante": {
+          "type": "string",
+          "description": "Norma resultante se sancionado"
+        },
+        "destinacoes": {
+          "type": "array",
+          "description": "Lista de alocações por órgão e unidade orçamentária"
+        },
+        "validationStatus": {
+          "type": "string",
+          "enum": ["VALIDADO", "DIVERGENCIA_VALORES", "SEM_DISCRIMINACAO"],
+          "description": "Resultado da conciliação financeira"
+        },
+        "temas": {
+          "type": "array",
+          "description": "Temas funcionais classificados deterministicamente"
+        },
+        "uoCodes": {
+          "type": "array",
+          "description": "Lista de códigos das UOs beneficiadas"
+        },
+        "sourceUrls": {
+          "type": "array",
+          "description": "Links oficiais de comprovação"
+        },
+        "syncedAt": {
+          "type": "string",
+          "description": "Data ISO da última sincronização com o Senado"
+        }
+      },
+      "required": ["id", "codigoMateria", "numero", "anoApresentacao", "ementa", "statusNormalizado"]
+    },
+    "PLNSyncJob": {
+      "title": "PLNSyncJob",
+      "description": "Controle de concorrência e status de sincronização de PLNs por ano",
+      "type": "object",
+      "properties": {
+        "ano": {
+          "type": "number",
+          "description": "Ano do exercício monitorado"
+        },
+        "status": {
+          "type": "string",
+          "enum": ["IDLE", "RUNNING", "SUCCESS", "ERROR"],
+          "description": "Estado do trabalho de sincronização"
+        },
+        "startedAt": {
+          "type": "string",
+          "description": "Início da sincronização"
+        },
+        "leaseExpiresAt": {
+          "type": "string",
+          "description": "Expiração do bloqueio"
+        },
+        "recordCount": {
+          "type": "number",
+          "description": "Total de PLNs processados"
+        },
+        "lastSuccessAt": {
+          "type": "string",
+          "description": "Data do último sucesso"
+        },
+        "lastError": {
+          "type": "string",
+          "description": "Último erro se houver"
+        }
+      },
+      "required": ["ano", "status"]
+    },
+    "ContatoWhatsapp": {
+      "title": "ContatoWhatsapp",
+      "description": "Registro de telefone e contato para envio de mensagens via WhatsApp",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Identificador único do contato"
+        },
+        "nome": {
+          "type": "string",
+          "description": "Nome do contato ou destinatário",
+          "maxLength": 120
+        },
+        "telefone": {
+          "type": "string",
+          "description": "Número do telefone normalizado com DDD e código do país",
+          "maxLength": 30
+        },
+        "telefoneFormatado": {
+          "type": "string",
+          "description": "Telefone formatado para exibição",
+          "maxLength": 30
+        },
+        "setorNota": {
+          "type": "string",
+          "description": "Setor, comissão, gabinete parlamentar ou nota",
+          "maxLength": 200
+        },
+        "ativo": {
+          "type": "boolean",
+          "description": "Status do contato para envio"
+        },
+        "criadoEm": {
+          "type": "string",
+          "description": "Data ISO de cadastro"
+        },
+        "atualizadoEm": {
+          "type": "string",
+          "description": "Data ISO da última atualização"
+        },
+        "criadoPor": {
+          "type": "string",
+          "description": "Email do administrador responsável"
+        }
+      },
+      "required": ["id", "nome", "telefone", "ativo"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "User",
+      "description": "Coleção de perfis de usuários cadastrados no sistema"
+    },
+    "/admins/{adminUid}": {
+      "schema": "AdminRole",
+      "description": "Coleção que mapeia UIDs autorizados com perfil de administrador"
+    },
+    "/cargas/{cargaId}": {
+      "schema": "CargaRegistro",
+      "description": "Coleção de registros de auditoria de cargas de dados realizadas"
+    },
+    "/relatos_erros/{relatoId}": {
+      "schema": "RelatoErro",
+      "description": "Coleção de falhas e erros reportados por usuários comuns e administradores"
+    },
+    "/status_bases/{docId}": {
+      "schema": "StatusBases",
+      "description": "Controle central de status e timestamps das bases ativas no provedor"
+    },
+    "/bases_consolidadas/{modulo}": {
+      "schema": "BaseConsolidada",
+      "description": "Persistência em nuvem das bases consolidadas ativas para sincronização multi-dispositivo"
+    },
+    "/agendamentos_relatorios_email/{agendamentoId}": {
+      "schema": "AgendamentoRelatorioEmail",
+      "description": "Coleção com os agendamentos de relatórios HTML por e-mail configurados pelos administradores"
+    },
+    "/plns/{plnId}": {
+      "schema": "PLN",
+      "description": "Coleção dos Projetos de Lei do Congresso Nacional (PLNs)"
+    },
+    "/pln_sync_jobs/{ano}": {
+      "schema": "PLNSyncJob",
+      "description": "Controle de bloqueio de concorrência e sincronização de PLNs"
+    },
+    "/contatos_whatsapp/{contatoId}": {
+      "schema": "ContatoWhatsapp",
+      "description": "Coleção de telefones e contatos cadastrados para envio de WhatsApp"
+    }
+  }
+}

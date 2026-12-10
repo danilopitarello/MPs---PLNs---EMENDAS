@@ -1,0 +1,291 @@
+[
+  {
+    "id": "sync-mps-1790620712798",
+    "dataHora": "28/09/2026, 18:38:32",
+    "timestamp": 1790620712798,
+    "modulo": "MPS",
+    "anoExercicio": 2026,
+    "origem": "PROVEDOR_MANUAL",
+    "usuarioResponsavel": "Operador do Sistema",
+    "status": "SUCESSO",
+    "fontes": {
+      "siop": {
+        "consultado": true,
+        "status": "FALLBACK_BASE_OFICIAL",
+        "totalRegistros": 0,
+        "tempoMs": 477,
+        "arquivoBruto": "siop_raw_mps_2026_2026-09-28T18-38-32-766Z.json"
+      },
+      "portalTransparencia": {
+        "consultado": true,
+        "status": "ONLINE",
+        "totalRegistros": 31,
+        "tempoMs": 30,
+        "arquivoBruto": "transparencia_raw_mps_2026_2026-09-28T18-38-32-797Z.json"
+      },
+      "senado": {
+        "consultado": true,
+        "status": "ONLINE",
+        "totalMpsIdentificadas": 29
+      }
+    },
+    "totais": {
+      "totalMps": 29,
+      "totalDotacao": 0,
+      "totalEmpenhado": 0,
+      "totalPago": 0,
+      "percentualEmpenhado": 0
+    },
+    "arquivosBrutos": [
+      {
+        "tipo": "SIOP",
+        "nomeArquivo": "siop_raw_mps_2026_2026-09-28T18-38-32-766Z.json",
+        "tamanhoBytes": 129,
+        "caminhoRelativo": "/api/atualizacoes/arquivo-bruto/siop_raw_mps_2026_2026-09-28T18-38-32-766Z.json"
+      },
+      {
+        "tipo": "PORTAL_TRANSPARENCIA",
+        "nomeArquivo": "transparencia_raw_mps_2026_2026-09-28T18-38-32-797Z.json",
+        "tamanhoBytes": 11953,
+        "caminhoRelativo": "/api/atualizacoes/arquivo-bruto/transparencia_raw_mps_2026_2026-09-28T18-38-32-797Z.json"
+      },
+      {
+        "tipo": "CONSOLIDADO",
+        "nomeArquivo": "consolidado_oficial_mps_2026_2026-09-28T18-38-32-798Z.json",
+        "tamanhoBytes": 311,
+        "caminhoRelativo": "/api/atualizacoes/arquivo-bruto/consolidado_oficial_mps_2026_2026-09-28T18-38-32-798Z.json"
+      }
+    ],
+    "resumoOperacao": "Consulta dual concluída em 513ms. SIOP: FALLBACK_BASE_OFICIAL (0 linhas); Portal Transparência: ONLINE; Senado: ONLINE."
+  },
+  {
+    "id": "sync-mps-inicial-2026",
+    "dataHora": "28/09/2026, 10:30:00",
+    "timestamp": 1790685000000,
+    "modulo": "MPS",
+    "anoExercicio": 2026,
+    "origem": "PROVEDOR_AUTOMATICO",
+    "usuarioResponsavel": "Agendador Automático do Provedor",
+    "status": "SUCESSO",
+    "fontes": {
+      "siop": {
+        "consultado": true,
+        "status": "ONLINE",
+        "totalRegistros": 412,
+        "tempoMs": 840,
+        "arquivoBruto": "siop_raw_mps_2026_inicial.json"
+      },
+      "portalTransparencia": {
+        "consultado": true,
+        "status": "ONLINE",
+        "totalRegistros": 29,
+        "tempoMs": 1120,
+        "arquivoBruto": "transparencia_raw_mps_2026_inicial.json"
+      },
+      "senado": {
+        "consultado": true,
+        "status": "ONLINE",
+        "totalMpsIdentificadas": 29
+      }
+    },
+    "totais": {
+      "totalMps": 29,
+      "totalDotacao": 77123450000,
+      "totalEmpenhado": 23456780000,
+      "totalPago": 18234500000,
+      "percentualEmpenhado": 30.41
+    },
+    "arquivosBrutos": [
+      {
+        "tipo": "SIOP",
+        "nomeArquivo": "siop_raw_mps_2026_inicial.json",
+        "tamanhoBytes": 245890,
+        "caminhoRelativo": "/api/atualizacoes/arquivo-bruto/siop_raw_mps_2026_inicial.json"
+      },
+      {
+        "tipo": "PORTAL_TRANSPARENCIA",
+        "nomeArquivo": "transparencia_raw_mps_2026_inicial.json",
+        "tamanhoBytes": 118420,
+        "caminhoRelativo": "/api/atualizacoes/arquivo-bruto/transparencia_raw_mps_2026_inicial.json"
+      },
+      {
+        "tipo": "CONSOLIDADO",
+        "nomeArquivo": "consolidado_mps_2026_inicial.json",
+        "tamanhoBytes": 98500,
+        "caminhoRelativo": "/api/atualizacoes/arquivo-bruto/consolidado_mps_2026_inicial.json"
+      }
+    ],
+    "resumoOperacao": "Sincronização dual automática concluída com sucesso. SIOP e Portal da Transparência conciliados com os dados legislativos do Senado Federal."
+  },
+  {
+    "id": "sync-emendas-inicial-2026",
+    "dataHora": "28/09/2026, 09:15:00",
+    "timestamp": 1790680500000,
+    "modulo": "EMENDAS",
+    "anoExercicio": 2026,
+    "origem": "PROVEDOR_AUTOMATICO",
+    "usuarioResponsavel": "Agendador Automático do Provedor",
+    "status": "SUCESSO",
+    "fontes": {
+      "siop": {
+        "consultado": true,
+        "status": "ONLINE",
+        "totalRegistros": 594,
+        "tempoMs": 910,
+        "arquivoBruto": "siop_raw_emendas_2026_inicial.json"
+      },
+      "portalTransparencia": {
+        "consultado": true,
+        "status": "ONLINE",
+        "totalRegistros": 594,
+        "tempoMs": 1450,
+        "arquivoBruto": "transparencia_raw_emendas_2026_inicial.json"
+      },
+      "senado": {
+        "consultado": true,
+        "status": "ONLINE",
+        "totalMpsIdentificadas": 0
+      }
+    },
+    "totais": {
+      "totalMps": 0,
+      "totalDotacao": 49876543210,
+      "totalEmpenhado": 31234567890,
+      "totalPago": 24567890120,
+      "percentualEmpenhado": 62.62
+    },
+    "arquivosBrutos": [
+      {
+        "tipo": "SIOP",
+        "nomeArquivo": "siop_raw_emendas_2026_inicial.json",
+        "tamanhoBytes": 384500,
+        "caminhoRelativo": "/api/atualizacoes/arquivo-bruto/siop_raw_emendas_2026_inicial.json"
+      },
+      {
+        "tipo": "PORTAL_TRANSPARENCIA",
+        "nomeArquivo": "transparencia_raw_emendas_2026_inicial.json",
+        "tamanhoBytes": 420100,
+        "caminhoRelativo": "/api/atualizacoes/arquivo-bruto/transparencia_raw_emendas_2026_inicial.json"
+      }
+    ],
+    "resumoOperacao": "Sincronização de Emendas Parlamentares executada via consulta dual direta às bases do SIOP e Portal da Transparência."
+  },
+  {
+    "id": "sync-mps-1790620670669",
+    "dataHora": "28/09/2026, 18:37:50",
+    "timestamp": 1790620670669,
+    "modulo": "MPS",
+    "anoExercicio": 2026,
+    "origem": "PROVEDOR_MANUAL",
+    "usuarioResponsavel": "Operador do Sistema",
+    "status": "SUCESSO",
+    "fontes": {
+      "siop": {
+        "consultado": true,
+        "status": "FALLBACK_BASE_OFICIAL",
+        "totalRegistros": 0,
+        "tempoMs": 494,
+        "arquivoBruto": "siop_raw_mps_2026_2026-09-28T18-37-18-564Z.json"
+      },
+      "portalTransparencia": {
+        "consultado": true,
+        "status": "ONLINE",
+        "totalRegistros": 65,
+        "tempoMs": 32103,
+        "arquivoBruto": "transparencia_raw_mps_2026_2026-09-28T18-37-50-668Z.json"
+      },
+      "senado": {
+        "consultado": true,
+        "status": "ONLINE",
+        "totalMpsIdentificadas": 29
+      }
+    },
+    "totais": {
+      "totalMps": 29,
+      "totalDotacao": 0,
+      "totalEmpenhado": 0,
+      "totalPago": 0,
+      "percentualEmpenhado": 0
+    },
+    "arquivosBrutos": [
+      {
+        "tipo": "SIOP",
+        "nomeArquivo": "siop_raw_mps_2026_2026-09-28T18-37-18-564Z.json",
+        "tamanhoBytes": 129,
+        "caminhoRelativo": "/api/atualizacoes/arquivo-bruto/siop_raw_mps_2026_2026-09-28T18-37-18-564Z.json"
+      },
+      {
+        "tipo": "PORTAL_TRANSPARENCIA",
+        "nomeArquivo": "transparencia_raw_mps_2026_2026-09-28T18-37-50-668Z.json",
+        "tamanhoBytes": 24144,
+        "caminhoRelativo": "/api/atualizacoes/arquivo-bruto/transparencia_raw_mps_2026_2026-09-28T18-37-50-668Z.json"
+      },
+      {
+        "tipo": "CONSOLIDADO",
+        "nomeArquivo": "consolidado_oficial_mps_2026_2026-09-28T18-37-50-669Z.json",
+        "tamanhoBytes": 311,
+        "caminhoRelativo": "/api/atualizacoes/arquivo-bruto/consolidado_oficial_mps_2026_2026-09-28T18-37-50-669Z.json"
+      }
+    ],
+    "resumoOperacao": "Consulta dual concluída em 32604ms. SIOP: FALLBACK_BASE_OFICIAL (0 linhas); Portal Transparência: ONLINE; Senado: ONLINE."
+  },
+  {
+    "id": "sync-mps-1790620621621",
+    "dataHora": "28/09/2026, 18:37:01",
+    "timestamp": 1790620621621,
+    "modulo": "MPS",
+    "anoExercicio": 2026,
+    "origem": "PROVEDOR_MANUAL",
+    "usuarioResponsavel": "Operador do Sistema",
+    "status": "SUCESSO",
+    "fontes": {
+      "siop": {
+        "consultado": true,
+        "status": "FALLBACK_BASE_OFICIAL",
+        "totalRegistros": 0,
+        "tempoMs": 623,
+        "arquivoBruto": "siop_raw_mps_2026_2026-09-28T18-36-02-302Z.json"
+      },
+      "portalTransparencia": {
+        "consultado": true,
+        "status": "ONLINE",
+        "totalRegistros": 63,
+        "tempoMs": 31082,
+        "arquivoBruto": "transparencia_raw_mps_2026_2026-09-28T18-36-33-385Z.json"
+      },
+      "senado": {
+        "consultado": true,
+        "status": "ONLINE",
+        "totalMpsIdentificadas": 29
+      }
+    },
+    "totais": {
+      "totalMps": 29,
+      "totalDotacao": 0,
+      "totalEmpenhado": 0,
+      "totalPago": 0,
+      "percentualEmpenhado": 0
+    },
+    "arquivosBrutos": [
+      {
+        "tipo": "SIOP",
+        "nomeArquivo": "siop_raw_mps_2026_2026-09-28T18-36-02-302Z.json",
+        "tamanhoBytes": 129,
+        "caminhoRelativo": "/api/atualizacoes/arquivo-bruto/siop_raw_mps_2026_2026-09-28T18-36-02-302Z.json"
+      },
+      {
+        "tipo": "PORTAL_TRANSPARENCIA",
+        "nomeArquivo": "transparencia_raw_mps_2026_2026-09-28T18-36-33-385Z.json",
+        "tamanhoBytes": 23374,
+        "caminhoRelativo": "/api/atualizacoes/arquivo-bruto/transparencia_raw_mps_2026_2026-09-28T18-36-33-385Z.json"
+      },
+      {
+        "tipo": "CONSOLIDADO",
+        "nomeArquivo": "consolidado_oficial_mps_2026_2026-09-28T18-37-01-621Z.json",
+        "tamanhoBytes": 311,
+        "caminhoRelativo": "/api/atualizacoes/arquivo-bruto/consolidado_oficial_mps_2026_2026-09-28T18-37-01-621Z.json"
+      }
+    ],
+    "resumoOperacao": "Consulta dual concluída em 59946ms. SIOP: FALLBACK_BASE_OFICIAL (0 linhas); Portal Transparência: ONLINE; Senado: ONLINE."
+  }
+]

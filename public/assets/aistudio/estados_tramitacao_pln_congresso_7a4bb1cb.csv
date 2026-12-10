@@ -1,0 +1,31 @@
+Versão Completa (Sistema Legislativo / CMO);Versão Curta;Fase de Tramitação
+Aguardando Leitura / Autuação;Aguardando Leitura;Fase 1: Recebimento e Instrução (CMO)
+Aguardando Despacho da Mesa;Aguardando Despacho;Fase 1: Recebimento e Instrução (CMO)
+Aguardando Publicação / Avulsos;Em Publicação;Fase 1: Recebimento e Instrução (CMO)
+Aguardando Designação de Relator;Sem Relator;Fase 1: Recebimento e Instrução (CMO)
+Aguardando Recebimento de Emendas / Em Prazo de Emendas;Prazo de Emendas;Fase 1: Recebimento e Instrução (CMO)
+Aguardando Nota Técnica / Subsídios da Consultoria;Em Análise Técnica;Fase 1: Recebimento e Instrução (CMO)
+Matéria com a Relatoria;Com o Relator;Fase 1: Recebimento e Instrução (CMO)
+Aguardando Parecer / Relatório;Aguardando Parecer;Fase 1: Recebimento e Instrução (CMO)
+Pronta para a Pauta na Comissão;Pronta para Pauta (CMO);Fase 2: Deliberação na Comissão (CMO)
+Incluída em Ordem do Dia / Pauta da Comissão;Pautada na CMO;Fase 2: Deliberação na Comissão (CMO)
+Vista Concedida na Comissão;Pedido de Vista;Fase 2: Deliberação na Comissão (CMO)
+Retirada de Pauta / Adiada a Votação na Comissão;Adiada na CMO;Fase 2: Deliberação na Comissão (CMO)
+Aprovada na Comissão / Aguardando Redação Final;Aprovada na CMO;Fase 2: Deliberação na Comissão (CMO)
+Pronta para Deliberação do Plenário;Pronta para Plenário;Fase 3: Deliberação no Plenário do Congresso
+Incluída em Ordem do Dia (Plenário);Pautada no Plenário;Fase 3: Deliberação no Plenário do Congresso
+Em Discussão / Votação no Plenário;Em Votação;Fase 3: Deliberação no Plenário do Congresso
+Aguardando Redação Final / Elaboração de Autógrafos;Em Redação Final;Fase 3: Deliberação no Plenário do Congresso
+Remetido à Sanção Presidencial;Remetido à Sanção;Fase 4: Fase Executiva (Sanção e Veto)
+Aguardando Sanção Presidencial;Aguardando Sanção;Fase 4: Fase Executiva (Sanção e Veto)
+Sancionado / Aguardando Publicação no DOU;Sancionado;Fase 4: Fase Executiva (Sanção e Veto)
+Vetado Totalmente / Vetado Parcialmente;Vetado;Fase 4: Fase Executiva (Sanção e Veto)
+Aguardando Apreciação de Veto;Aguardando Veto;Fase 4: Fase Executiva (Sanção e Veto)
+Aguardando Promulgação;Aguardando Promulgação;Fase 4: Fase Executiva (Sanção e Veto)
+Transformada em Norma Jurídica;Virou Lei;Fase 5: Desfechos e Encerramento
+Tramitação Encerrada;Encerrada;Fase 5: Desfechos e Encerramento
+Prejudicado;Prejudicado;Fase 5: Desfechos e Encerramento
+Retirado pelo Autor;Retirado;Fase 5: Desfechos e Encerramento
+Rejeitado;Rejeitado;Fase 5: Desfechos e Encerramento
+Devolvido ao Autor;Devolvido;Fase 5: Desfechos e Encerramento
+Arquivado / Arquivado ao Final da Legislatura;Arquivado;Fase 5: Desfechos e Encerramento

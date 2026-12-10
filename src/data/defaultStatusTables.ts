@@ -1,0 +1,88 @@
+export interface StatusTableItem {
+  id: string;
+  status: string;
+  versaoCurta: string;
+  fase?: string;
+  codigoOficial?: string;
+  siglaOficial?: string;
+  vigencia?: string;
+}
+
+export const defaultPlnStatusTable: StatusTableItem[] = [
+  { id: "s_1", status: "AGUARDANDO LEITURA", versaoCurta: "Aguardando Leitura", fase: "Recebimento e Despacho Inicial", codigoOficial: "13", siglaOficial: "AGLEIT", vigencia: "Ativo" },
+  { id: "s_2", status: "MATÉRIA LIDA EM PLENÁRIO.", versaoCurta: "Lida em Plenário", fase: "Recebimento e Despacho Inicial", codigoOficial: "147", siglaOficial: "LEITURA", vigencia: "Ativo" },
+  { id: "s_3", status: "AGUARDANDO DESPACHO", versaoCurta: "Aguardando Despacho", fase: "Recebimento e Despacho Inicial", codigoOficial: "175", siglaOficial: "AGDESP", vigencia: "Ativo" },
+  { id: "s_4", status: "MATÉRIA DESPACHADA", versaoCurta: "Matéria Despachada", fase: "Recebimento e Despacho Inicial", codigoOficial: "177", siglaOficial: "MATDESP", vigencia: "Ativo" },
+  { id: "s_5", status: "AUTUAÇÃO FINALIZADA", versaoCurta: "Autuada", fase: "Recebimento e Despacho Inicial", codigoOficial: "115", siglaOficial: "AUTUAFIN", vigencia: "Ativo" },
+  { id: "s_6", status: "MATÉRIA EM TRAMITAÇÃO", versaoCurta: "Em Tramitação", fase: "Recebimento e Despacho Inicial", codigoOficial: "148", siglaOficial: "TRAMITA", vigencia: "Ativo" },
+  { id: "s_7", status: "AGUARDANDO PUBLICAÇÃO", versaoCurta: "Aguardando Publicação", fase: "Recebimento e Despacho Inicial", codigoOficial: "18", siglaOficial: "AGPUB", vigencia: "Extinto (1999)" },
+  { id: "s_8", status: "AGUARDANDO DESIGNAÇÃO DO RELATOR", versaoCurta: "Sem Relator", fase: "Instrução Técnica e Emendas (CMO)", codigoOficial: "87", siglaOficial: "AGDREL", vigencia: "Ativo" },
+  { id: "s_9", status: "AGUARDANDO RECEBIMENTO DE EMENDAS", versaoCurta: "Prazo de Emendas", fase: "Instrução Técnica e Emendas (CMO)", codigoOficial: "20", siglaOficial: "AGREMD", vigencia: "Ativo" },
+  { id: "s_10", status: "AGUARDANDO RECEBIMENTO DE EMENDAS PERANTE A MESA", versaoCurta: "Emendas na Mesa", fase: "Instrução Técnica e Emendas (CMO)", codigoOficial: "88", siglaOficial: "AGREMESA", vigencia: "Ativo" },
+  { id: "s_11", status: "AGUARDANDO RECEBIMENTO DE EMENDAS AO RELATÓRIO PRELIMINAR", versaoCurta: "Emendas ao Rel. Preliminar", fase: "Instrução Técnica e Emendas (CMO)", codigoOficial: "7366366", siglaOficial: "AGEMD_PRELIM", vigencia: "Ativo" },
+  { id: "s_12", status: "ENCERRADO O PRAZO PARA RECEBIMENTO DE EMENDAS", versaoCurta: "Fim do Prazo de Emendas", fase: "Instrução Técnica e Emendas (CMO)", codigoOficial: "153", siglaOficial: "EPREM", vigencia: "Ativo" },
+  { id: "s_13", status: "ENCERRADO O PRAZO PARA RECEBIMENTO DE EMENDAS PERANTE A MESA", versaoCurta: "Fim Emendas na Mesa", fase: "Instrução Técnica e Emendas (CMO)", codigoOficial: "7380792", siglaOficial: "EPREMESA", vigencia: "Ativo" },
+  { id: "s_14", status: "EM EXAME TÉCNICO PRELIMINAR", versaoCurta: "Em Exame Técnico", fase: "Instrução Técnica e Emendas (CMO)", codigoOficial: "104", siglaOficial: "EXAME", vigencia: "Ativo" },
+  { id: "s_15", status: "AGUARDANDO ELABORAÇÃO DE NOTA TÉCNICA", versaoCurta: "Aguardando Nota Técnica", fase: "Instrução Técnica e Emendas (CMO)", codigoOficial: "5", siglaOficial: "AGENT", vigencia: "Extinto (1999)" },
+  { id: "s_16", status: "MATÉRIA COM A RELATORIA", versaoCurta: "Com o Relator", fase: "Instrução Técnica e Emendas (CMO)", codigoOficial: "91", siglaOficial: "RELATOR", vigencia: "Ativo" },
+  { id: "s_17", status: "AGUARDANDO PARECER (CN)", versaoCurta: "Aguardando Parecer (CN)", fase: "Instrução Técnica e Emendas (CMO)", codigoOficial: "106", siglaOficial: "AGPAR", vigencia: "Ativo" },
+  { id: "s_18", status: "AGUARDANDO LEITURA PARECER (ES)", versaoCurta: "Aguardando Leitura Parecer", fase: "Instrução Técnica e Emendas (CMO)", codigoOficial: "14", siglaOficial: "AGLPAR", vigencia: "Ativo" },
+  { id: "s_19", status: "AGUARDANDO AUDIÊNCIA PÚBLICA", versaoCurta: "Aguardando Audiência", fase: "Instrução Técnica e Emendas (CMO)", codigoOficial: "7352323", siglaOficial: "AGAUDPUB", vigencia: "Ativo" },
+  { id: "s_20", status: "AUDIÊNCIA PÚBLICA REALIZADA", versaoCurta: "Audiência Realizada", fase: "Instrução Técnica e Emendas (CMO)", codigoOficial: "7352321", siglaOficial: "AUDPUBREALIZ", vigencia: "Ativo" },
+  { id: "s_21", status: "AGUARDANDO INFORMAÇÕES", versaoCurta: "Aguardando Informações", fase: "Instrução Técnica e Emendas (CMO)", codigoOficial: "11", siglaOficial: "AGINF", vigencia: "Ativo" },
+  { id: "s_22", status: "AGUARDANDO INFORMAÇÕES COMPLEMENTARES", versaoCurta: "Aguardando Info. Compl.", fase: "Instrução Técnica e Emendas (CMO)", codigoOficial: "100", siglaOficial: "AGINFCOMP", vigencia: "Ativo" },
+  { id: "s_23", status: "INFORMAÇÕES RECEBIDAS", versaoCurta: "Informações Recebidas", fase: "Instrução Técnica e Emendas (CMO)", codigoOficial: "79", siglaOficial: "INFREC", vigencia: "Ativo" },
+  { id: "s_24", status: "AGUARDANDO DOCUMENTAÇÃO COMPLEMENTAR SOLICITADA", versaoCurta: "Aguardando Documentação", fase: "Instrução Técnica e Emendas (CMO)", codigoOficial: "82", siglaOficial: "AGDOC", vigencia: "Ativo" },
+  { id: "s_25", status: "FIXAÇÃO DE CALENDÁRIO", versaoCurta: "Calendário Fixado", fase: "Instrução Técnica e Emendas (CMO)", codigoOficial: "151", siglaOficial: "FIXA", vigencia: "Ativo" },
+  { id: "s_26", status: "PRAZO FINAL PRORROGADO", versaoCurta: "Prazo Prorrogado", fase: "Instrução Técnica e Emendas (CMO)", codigoOficial: "152", siglaOficial: "PRFP", vigencia: "Ativo" },
+  { id: "s_27", status: "PRONTA PARA A PAUTA NA COMISSÃO", versaoCurta: "Pronta para Pauta (CMO)", fase: "Deliberação na Comissão (CMO)", codigoOficial: "42", siglaOficial: "PRONTPAUT", vigencia: "Ativo" },
+  { id: "s_28", status: "INCLUÍDA NA PAUTA DA REUNIÃO", versaoCurta: "Pautada na Reunião", fase: "Deliberação na Comissão (CMO)", codigoOficial: "138", siglaOficial: "INPAUTA", vigencia: "Ativo" },
+  { id: "s_29", status: "PEDIDO DE VISTA CONCEDIDO", versaoCurta: "Pedido de Vista", fase: "Deliberação na Comissão (CMO)", codigoOficial: "90", siglaOficial: "PEDVISTA", vigencia: "Ativo" },
+  { id: "s_30", status: "APROVADO PARECER PRELIMINAR NA COMISSÃO", versaoCurta: "Parecer Preliminar Aprovado", fase: "Deliberação na Comissão (CMO)", codigoOficial: "182", siglaOficial: "APPARPREL", vigencia: "Ativo" },
+  { id: "s_31", status: "APROVADO PARECER DE COMITÊ", versaoCurta: "Parecer de Comitê Aprovado", fase: "Deliberação na Comissão (CMO)", codigoOficial: "7352396", siglaOficial: "APRVPARCOMITE", vigencia: "Ativo" },
+  { id: "s_32", status: "APROVADO PARECER NA COMISSÃO", versaoCurta: "Parecer Aprovado na CMO", fase: "Deliberação na Comissão (CMO)", codigoOficial: "89", siglaOficial: "APRVPAR", vigencia: "Ativo" },
+  { id: "s_33", status: "PRONTO PARA DELIBERAÇÃO DO PLENÁRIO", versaoCurta: "Pronta para Plenário", fase: "Deliberação no Plenário do Congresso Nacional", codigoOficial: "8", siglaOficial: "PRONDEPLEN", vigencia: "Ativo" },
+  { id: "s_34", status: "AGENDADA PARA ORDEM DO DIA", versaoCurta: "Agendada Ordem do Dia", fase: "Deliberação no Plenário do Congresso Nacional", codigoOficial: "86", siglaOficial: "AGDDO", vigencia: "Ativo" },
+  { id: "s_35", status: "INCLUÍDA EM ORDEM DO DIA", versaoCurta: "Em Ordem do Dia", fase: "Deliberação no Plenário do Congresso Nacional", codigoOficial: "78", siglaOficial: "INCLOD", vigencia: "Ativo" },
+  { id: "s_36", status: "INCLUÍDO PARECER EM ORDEM DO DIA", versaoCurta: "Parecer em Ordem do Dia", fase: "Deliberação no Plenário do Congresso Nacional", codigoOficial: "127", siglaOficial: "INCLOD(PAR", vigencia: "Ativo" },
+  { id: "s_37", status: "SOBRESTADA", versaoCurta: "Sobrestada", fase: "Deliberação no Plenário do Congresso Nacional", codigoOficial: "62", siglaOficial: "SBRTA", vigencia: "Ativo" },
+  { id: "s_38", status: "SOBRESTANDO A PAUTA DO CONGRESSO NACIONAL", versaoCurta: "Sobrestamento Pauta CN", fase: "Deliberação no Plenário do Congresso Nacional", codigoOficial: "172", siglaOficial: "SOBPAUTCN", vigencia: "Ativo" },
+  { id: "s_39", status: "APROVADA", versaoCurta: "Aprovada", fase: "Deliberação no Plenário do Congresso Nacional", codigoOficial: "25", siglaOficial: "APRVD", vigencia: "Ativo" },
+  { id: "s_40", status: "APROVADO O SUBSTITUTIVO", versaoCurta: "Substitutivo Aprovado", fase: "Deliberação no Plenário do Congresso Nacional", codigoOficial: "113", siglaOficial: "APRVSUB", vigencia: "Ativo" },
+  { id: "s_41", status: "AGUARDANDO ELABORAÇÃO REDAÇÃO FINAL", versaoCurta: "Em Redação Final", fase: "Deliberação no Plenário do Congresso Nacional", codigoOficial: "6", siglaOficial: "AGERF", vigencia: "Extinto (1999)" },
+  { id: "s_42", status: "REMETIDA À SANÇÃO", versaoCurta: "Remetida à Sanção", fase: "Sanção, Veto e Promulgação", codigoOficial: "57", siglaOficial: "RMSAN", vigencia: "Ativo" },
+  { id: "s_43", status: "REMETIDA AO GABINETE CIVIL", versaoCurta: "Remetida ao Gabinete Civil", fase: "Sanção, Veto e Promulgação", codigoOficial: "54", siglaOficial: "RMGC", vigencia: "Ativo" },
+  { id: "s_44", status: "RECEBIDOS AUTÓGRAFOS DA PRESIDÊNCIA DA REPÚBLICA", versaoCurta: "Autógrafos Recebidos", fase: "Sanção, Veto e Promulgação", codigoOficial: "4", siglaOficial: "RECAUT", vigencia: "Extinto (1999)" },
+  { id: "s_45", status: "VETADA", versaoCurta: "Vetada", fase: "Sanção, Veto e Promulgação", codigoOficial: "77", siglaOficial: "VTDA", vigencia: "Ativo" },
+  { id: "s_46", status: "VETO DELIBERADO PELO PLENÁRIO", versaoCurta: "Veto Deliberado", fase: "Sanção, Veto e Promulgação", codigoOficial: "184", siglaOficial: "VETDELIB", vigencia: "Ativo" },
+  { id: "s_47", status: "VETO MANTIDO", versaoCurta: "Veto Mantido", fase: "Sanção, Veto e Promulgação", codigoOficial: "102", siglaOficial: "VETOMANT", vigencia: "Extinto (2019)" },
+  { id: "s_48", status: "VETO DERRUBADO", versaoCurta: "Veto Derrubado", fase: "Sanção, Veto e Promulgação", codigoOficial: "103", siglaOficial: "VETODERR", vigencia: "Extinto (2019)" },
+  { id: "s_49", status: "REMETIDA À PROMULGAÇÃO", versaoCurta: "Remetida à Promulgação", fase: "Sanção, Veto e Promulgação", codigoOficial: "55", siglaOficial: "RMPRO", vigencia: "Ativo" },
+  { id: "s_50", status: "REMETIDA À PROMULGAÇÃO COM DISPOSITIVOS PENDENTES DE DELIBERAÇÃO", versaoCurta: "Remetida à Promulgação (Pend.)", fase: "Sanção, Veto e Promulgação", codigoOficial: "7369335", siglaOficial: "RMPROPENDENTE", vigencia: "Ativo" },
+  { id: "s_51", status: "TRANSFORMADA EM NORMA JURÍDICA", versaoCurta: "Virou Lei", fase: "Encerramento e Desfechos", codigoOficial: "64", siglaOficial: "TNJR", vigencia: "Ativo" },
+  { id: "s_52", status: "TRANSFORMADA EM NORMA JURÍDICA COM VETO PARCIAL", versaoCurta: "Virou Lei (c/ Veto Parcial)", fase: "Encerramento e Desfechos", codigoOficial: "92", siglaOficial: "TNJRVETO", vigencia: "Ativo" },
+  { id: "s_53", status: "TRAMITAÇÃO ENCERRADA", versaoCurta: "Tramitação Encerrada", fase: "Encerramento e Desfechos", codigoOficial: "183", siglaOficial: "TRMENC", vigencia: "Ativo" },
+  { id: "s_54", status: "PREJUDICADA", versaoCurta: "Prejudicada", fase: "Encerramento e Desfechos", codigoOficial: "43", siglaOficial: "PRJDA", vigencia: "Ativo" },
+  { id: "s_55", status: "PREJUDICADA AO FINAL DA LEGISLATURA", versaoCurta: "Prejudicada (Fim Legislatura)", fase: "Encerramento e Desfechos", codigoOficial: "144", siglaOficial: "PREJFINLEG", vigencia: "Ativo" },
+  { id: "s_56", status: "RETIRADA PELO AUTOR", versaoCurta: "Retirada pelo Autor", fase: "Encerramento e Desfechos", codigoOficial: "60", siglaOficial: "RTPA", vigencia: "Ativo" },
+  { id: "s_57", status: "DESISTÊNCIA DE APRESENTAÇÃO", versaoCurta: "Desistência", fase: "Encerramento e Desfechos", codigoOficial: "7351483", siglaOficial: "DESIST_APRES", vigencia: "Ativo" },
+  { id: "s_58", status: "REJEITADA", versaoCurta: "Rejeitada", fase: "Encerramento e Desfechos", codigoOficial: "49", siglaOficial: "RJTDA", vigencia: "Ativo" },
+  { id: "s_59", status: "DEVOLVIDA", versaoCurta: "Devolvida", fase: "Encerramento e Desfechos", codigoOficial: "39", siglaOficial: "DEVOLV", vigencia: "Extinto (1999)" },
+  { id: "s_60", status: "DEVOLVIDO EM ATENDIMENTO A DECISAO JUDICIAL", versaoCurta: "Devolvida (Decisão Judicial)", fase: "Encerramento e Desfechos", codigoOficial: "179", siglaOficial: "DEVOLVDJ", vigencia: "Ativo" },
+  { id: "s_61", status: "ARQUIVADA", versaoCurta: "Arquivada", fase: "Encerramento e Desfechos", codigoOficial: "137", siglaOficial: "ARQV", vigencia: "Ativo" },
+  { id: "s_62", status: "ARQUIVADA AO FINAL DA LEGISLATURA", versaoCurta: "Arquivada (Fim Legislatura)", fase: "Encerramento e Desfechos", codigoOficial: "28", siglaOficial: "ARQVD", vigencia: "Ativo" },
+  { id: "s_63", status: "SEM EFICÁCIA", versaoCurta: "Sem Eficácia", fase: "Encerramento e Desfechos", codigoOficial: "63", siglaOficial: "SEFICA", vigencia: "Ativo" },
+  { id: "s_64", status: "REVOGADA", versaoCurta: "Revogada", fase: "Encerramento e Desfechos", codigoOficial: "48", siglaOficial: "RVGA", vigencia: "Ativo" },
+];
+
+export const defaultMpStatusTable: StatusTableItem[] = [
+  { id: "mp_1", status: "AGUARDANDO DESIGNAÇÃO DO RELATOR", versaoCurta: "Sem Relator", fase: "Instrução" },
+  { id: "mp_2", status: "AGUARDANDO RECEBIMENTO DE EMENDAS", versaoCurta: "Prazo de Emendas", fase: "Instrução" },
+  { id: "mp_3", status: "MATÉRIA COM A RELATORIA", versaoCurta: "Com o Relator", fase: "Instrução" },
+  { id: "mp_4", status: "PRONTA PARA A PAUTA NA COMISSÃO", versaoCurta: "Pronta para Pauta", fase: "Deliberação" },
+  { id: "mp_5", status: "INCLUÍDA EM ORDEM DO DIA", versaoCurta: "Em Ordem do Dia", fase: "Plenário" },
+  { id: "mp_6", status: "APROVADA", versaoCurta: "Aprovada", fase: "Plenário" },
+  { id: "mp_7", status: "TRANSFORMADA EM NORMA JURÍDICA", versaoCurta: "Virou Lei", fase: "Encerramento" },
+  { id: "mp_8", status: "PERDA DE EFICÁCIA", versaoCurta: "Perda de Eficácia", fase: "Encerramento" },
+  { id: "mp_9", status: "REJEITADA", versaoCurta: "Rejeitada", fase: "Encerramento" }
+];

@@ -1,0 +1,15 @@
+{
+  "existe": true,
+  "ultimaAtualizacao": "2026-11-15T12:31:58.963Z",
+  "dataAtualizacaoFormatada": "15/11/2026 às 09:31",
+  "dataAtualizacaoDia": "2026-11-15",
+  "foiAtualizadoHoje": true,
+  "tamanhoBytes": 49708837,
+  "tamanhoFormatado": "47.41 MB",
+  "totalRegistros": 94929,
+  "origem": "Portal da Transparência / CGU",
+  "urlFonte": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/emendas-parlamentares/EmendasParlamentares.zip",
+  "mensagem": "Download e gravação concluídos com êxito em 1.7s (47.41 MB).",
+  "emDownload": false,
+  "gravadoEm": "2026-11-15T12:31:58.964Z"
+}
